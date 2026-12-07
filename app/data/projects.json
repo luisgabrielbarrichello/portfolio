@@ -39,7 +39,7 @@
     },
     {
         "title": "Steel Sales Calculator",
-        "description": "O projeto é uma calculado para Vendedores e pessoas interessadas nos calculos de construção civil, onde as pessoas tendem a ter maior dificuldade de entendimento. O projeto também é para eu conhecer e aprender o básico bootstrap, além disso, praticar meus conhecimentos.",
+        "description": "Ferramenta web desenvolvida para apoiar vendedores e profissionais da construção civil na realização de cálculos relacionados a produtos de aço, tornando o processo mais rápido, organizado e confiável.",
         "image_url": "/assets/img/projects/steel-sales-calculator.webp",
         "technologies": [
             "React",
@@ -50,8 +50,8 @@
         "url_github": "https://github.com/LuisBarrichello/SteelSalesCalculator",
         "featured": false,
         "case_study": {
-            "problem": "O cálculo de materiais utilizados na construção civil pode ser complexo para vendedores e profissionais que precisam realizar estimativas com frequência. A necessidade de consultar diferentes fórmulas e realizar cálculos manualmente pode tornar o atendimento mais demorado e aumentar a possibilidade de erros.",
-            "solution": "Desenvolvi uma aplicação web que reúne ferramentas de cálculo para diferentes aplicações da construção civil em uma única interface. A plataforma organiza os cálculos por categorias, como sapatas, estribos, colunas e outros elementos, facilitando o acesso às ferramentas e tornando o processo mais ágil e intuitivo."
+            "problem": "Os cálculos utilizados na venda de produtos de aço para construção civil podem ser complexos e sujeitos a erros quando realizados manualmente, especialmente durante o atendimento ao cliente e a elaboração de orçamentos.",
+            "solution": "Desenvolvi uma calculadora web com uma interface direta e organizada, permitindo inserir as informações necessárias e obter os resultados de forma rápida. A ferramenta foi pensada para apoiar o trabalho comercial e reduzir a dependência de cálculos manuais."
         },
         "category": "Front End"
     }
