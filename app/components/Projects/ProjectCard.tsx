@@ -1,6 +1,7 @@
 import Image from 'next/image';
-import { FaArrowRightLong } from 'react-icons/fa6';
+import Button from '../common/Buttons/Button';
 import IconDocument from '@/app/assets/icons/document.svg';
+import IconLink from '@/app/assets/icons/link.svg';
 
 interface ProjectCardProps {
     project: {
@@ -8,13 +9,19 @@ interface ProjectCardProps {
         title: string;
         description: string;
         homepage?: string;
-        featured?: boolean;
+        case_study?: {
+            problem: string;
+            solution: string;
+        };
     };
     onOpenModal: () => void;
 }
 
 function ProjectCard({ project, onOpenModal }: ProjectCardProps) {
-    const { image_url, title, description, homepage, featured } = project;
+    const { image_url, title, description, homepage, case_study } = project;
+    const hasCaseStudy = Boolean(
+        case_study?.problem.trim() || case_study?.solution.trim(),
+    );
 
     return (
         <article className="group flex flex-col h-full overflow-hidden rounded-2xl bg-white dark:bg-dark-20 border border-gray-200 dark:border-gray-800 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md">
@@ -57,26 +64,31 @@ function ProjectCard({ project, onOpenModal }: ProjectCardProps) {
                     {description}
                 </p>
 
-                {/* Project Action */}
-                <div className="mt-auto pt-6">
-                    {featured ? (
-                        <button
-                            onClick={onOpenModal}
-                            className="group/link inline-flex items-center gap-2 text-sm font-semibold text-brand hover:text-brand-dark transition-colors">
-                            <IconDocument className="w-4 h-4" />
-                            Ver estudo de caso
-                            <FaArrowRightLong className="ml-1 w-3 h-3 transition-transform duration-300 group-hover/link:translate-x-1" />
-                        </button>
-                    ) : homepage ? (
-                        <a
-                            href={homepage}
+                {/* Project Actions */}
+                <div className="mt-auto pt-6 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+                    {homepage && (
+                        <Button
+                            variant="purple-blue"
+                            content="Visualizar site"
+                            IconComponent={IconLink}
+                            altImage="Visualizar site"
+                            pathLink={homepage}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="group/link inline-flex items-center gap-2 text-sm font-semibold text-brand hover:text-brand-dark transition-colors">
-                            Visualizar projeto
-                            <FaArrowRightLong className="w-3 h-3 transition-transform duration-300 group-hover/link:translate-x-1" />
-                        </a>
-                    ) : null}
+                            className="w-full sm:w-auto min-w-[190px] min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+                        />
+                    )}
+
+                    {hasCaseStudy && (
+                        <Button
+                            variant="outline"
+                            content="Ver estudo de caso"
+                            IconComponent={IconDocument}
+                            altImage="Estudo de caso"
+                            onClick={onOpenModal}
+                            className="w-full sm:w-auto min-w-[190px] min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2"
+                        />
+                    )}
                 </div>
             </div>
         </article>

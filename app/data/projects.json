@@ -15,8 +15,7 @@
         "featured": true,
         "case_study": {
             "problem": "O negócio precisava de uma presença digital profissional para apresentar seus serviços de higienização, transmitir confiança aos potenciais clientes e facilitar o contato para solicitação de orçamentos.",
-            "solution": "Desenvolvi uma landing page personalizada, com identidade visual própria, layout responsivo, apresentação estratégica dos serviços, seção de resultados antes e depois, diferenciais e múltiplos pontos de contato via WhatsApp. O projeto também conta com animações para tornar a experiência de navegação mais dinâmica.",
-            "learnings": "Aprimorei minhas habilidades na criação de interfaces responsivas com React e Tailwind CSS, organização e reutilização de componentes, implementação de animações, estruturação de páginas com foco em conversão e publicação de projetos utilizando Cloudflare Pages."
+            "solution": "Desenvolvi uma landing page personalizada, com identidade visual própria, layout responsivo, apresentação estratégica dos serviços, seção de resultados antes e depois, diferenciais e múltiplos pontos de contato via WhatsApp. O projeto também conta com animações para tornar a experiência de navegação mais dinâmica."
         },
         "category": "Front End"
     },
@@ -34,8 +33,7 @@
         "featured": true,
         "case_study": {
             "problem": "O cliente, um nutricionista, possuía um site desatualizado, com baixa performance e que não refletia sua nova identidade visual focada em nutrição esportiva.",
-            "solution": "Desenvolvi uma landing page totalmente nova a partir do zero, utilizando React e Tailwind CSS para criar um design moderno, rápido e totalmente responsivo. A estrutura foi pensada para guiar o usuário e facilitar a conversão, alinhada às novas inspirações e ao público-alvo do cliente.",
-            "learnings": "Este foi meu primeiro projeto aplicando Tailwind CSS em um contexto profissional, o que solidificou minhas habilidades no framework. Aprimorei também minhas práticas em componentização com React e na criação de layouts 'mobile-first'."
+            "solution": "Desenvolvi uma landing page totalmente nova a partir do zero, utilizando React e Tailwind CSS para criar um design moderno, rápido e totalmente responsivo. A estrutura foi pensada para guiar o usuário e facilitar a conversão, alinhada às novas inspirações e ao público-alvo do cliente."
         },
         "category": "Front End"
     },
@@ -52,35 +50,9 @@
         "url_github": "https://github.com/LuisBarrichello/SteelSalesCalculator",
         "featured": false,
         "case_study": {
-            "problem": "",
-            "solution": "",
-            "learnings": ""
+            "problem": "O cálculo de materiais utilizados na construção civil pode ser complexo para vendedores e profissionais que precisam realizar estimativas com frequência. A necessidade de consultar diferentes fórmulas e realizar cálculos manualmente pode tornar o atendimento mais demorado e aumentar a possibilidade de erros.",
+            "solution": "Desenvolvi uma aplicação web que reúne ferramentas de cálculo para diferentes aplicações da construção civil em uma única interface. A plataforma organiza os cálculos por categorias, como sapatas, estribos, colunas e outros elementos, facilitando o acesso às ferramentas e tornando o processo mais ágil e intuitivo."
         },
         "category": "Front End"
-    },
-    {
-        "title": "Sistema de Gestão do Museu Magma",
-        "description": "Sistema de gestão completo (ERP/PDV) construído para o Museu Magma. Inclui controle de inventário, ponto de venda (PDV), gerenciamento de clientes, usuários, permissões granulares e relatórios de lucratividade.",
-        "image_url": "/assets/img/projects/museu-magma-dashboard.webp",
-        "technologies": [
-            "React",
-            "Django REST Framework",
-            "PostgreSQL",
-            "JavaScript (ES6+)",
-            "CSS (Responsive)",
-            "Python",
-            "Axios",
-            "Chart.js",
-            "JWT"
-        ],
-        "homepage": "https://sistemamuseumagma.vercel.app/",
-        "url_github": "https://github.com/LuisBarrichello/museu-magma-frontend",
-        "featured": true,
-        "case_study": {
-            "problem": "O museu utilizava um sistema monolítico antigo, lento e não responsivo, que dificultava o gerenciamento diário do inventário e das vendas, sem controle de permissões de acesso.",
-            "solution": "Refatoração completa da arquitetura. O backend foi recriado como uma API RESTful (Django/Python) e o frontend foi construído do zero como uma Single-Page Application (React), resultando em um sistema rápido, seguro e totalmente responsivo.",
-            "learnings": "Domínio em arquitetura de microsserviços, implementação de autenticação JWT com token refresh, criação de permissões granulares no backend (DRF), gerenciamento de estado global no frontend (React Context) e deploy completo de uma aplicação Full Stack em nuvem (Vercel, Render, Neon)."
-        },
-        "category": "Full Stack"
     }
 ]
