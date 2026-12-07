@@ -9,7 +9,6 @@ interface ProjectModalProps {
         case_study: {
             problem: string;
             solution: string;
-            learnings: string;
         };
     };
     onClose: () => void;
@@ -48,11 +47,6 @@ function ProjectModal({ project, onClose }: ProjectModalProps) {
             number: '02',
             title: 'A solução',
             content: project.case_study.solution,
-        },
-        {
-            number: '03',
-            title: 'Aprendizados',
-            content: project.case_study.learnings,
         },
     ];
 

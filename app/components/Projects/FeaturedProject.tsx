@@ -72,26 +72,26 @@ function FeaturedProject({ project, onOpenModal }: FeaturedProjectProps) {
                     </div>
 
                     {/* Project Actions */}
-                    <div className="flex flex-col sm:flex-row gap-3 shrink-0">
-                        {case_study && (
-                            <Button
-                                variant="ghost"
-                                content="Ver estudo de caso"
-                                IconComponent={IconDocument}
-                                altImage="Estudo de caso"
-                                onClick={onOpenModal}
-                            />
-                        )}
-
+                    <div className="flex w-full lg:w-auto flex-col sm:flex-row gap-3 shrink-0">
                         {homepage && (
                             <Button
-                                variant="outline"
+                                variant="ghost"
                                 content="Visualizar projeto"
                                 IconComponent={IconLink}
                                 altImage="Visualizar projeto"
                                 pathLink={homepage}
                                 target="_blank"
                                 rel="noopener noreferrer"
+                            />
+                        )}
+
+                        {case_study && (
+                            <Button
+                                variant="outline"
+                                content="Ver estudo de caso"
+                                IconComponent={IconDocument}
+                                altImage="Estudo de caso"
+                                onClick={onOpenModal}
                             />
                         )}
                     </div>

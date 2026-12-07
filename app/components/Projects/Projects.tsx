@@ -15,7 +15,6 @@ interface ProjectModalProps {
         case_study: {
             problem: string;
             solution: string;
-            learnings: string;
         };
     };
     onClose: () => void;
